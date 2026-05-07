@@ -9,9 +9,9 @@ import java.awt.*;
 public class CostumerPage {
 
     private JLabel createTitle() {
-        JLabel title = new JLabel("Event Ticket Booking System", SwingConstants.CENTER);
-        title.setFont(new Font("Arial", Font.BOLD, 22));
-        title.setForeground(new Color(70, 0, 120)); 
+        JLabel title = new JLabel("★ Event Ticket Booking System ★", SwingConstants.CENTER);
+title.setFont(new Font("SansSerif", Font.BOLD, 22));
+title.setForeground(new Color(70, 0, 120));
         return title;
     }
 
